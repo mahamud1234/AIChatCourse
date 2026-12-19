@@ -8,6 +8,7 @@
 import SwiftUI
 
 struct ProfileView: View {
+
     @State private var showSettingsView: Bool = false
     var body: some View {
         NavigationStack {
@@ -20,7 +21,8 @@ struct ProfileView: View {
                 }
         }
         .sheet(isPresented: $showSettingsView) {
-            Text("Settings")
+//            Text("Settings")
+            SettingsView()
         }
     }
 
