@@ -17,4 +17,10 @@ extension View {
         .background(.accent)
         .cornerRadius(10)
     }
+
+    func tappableArea() -> some View {
+        self
+        .padding(8)
+        .background(Color.black.opacity(0.0001))
+    }
 }

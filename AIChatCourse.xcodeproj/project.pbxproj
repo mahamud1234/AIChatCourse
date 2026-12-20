@@ -6,6 +6,10 @@
 	objectVersion = 110;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		71B9633430D77D08004A0457 /* SDWebImageSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = 71B9633330D77D08004A0457 /* SDWebImageSwiftUI */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		71B9621C30CEF914004A0457 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -29,9 +33,22 @@
 		71B9622530CEF914004A0457 /* AIChatCourseUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AIChatCourseUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		71B9632C30D77B8C004A0457 /* Exceptions for "AIChatCourse" folder in "AIChatCourse" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 71B9620D30CEF913004A0457 /* AIChatCourse */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		71B9621030CEF913004A0457 /* AIChatCourse */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				71B9632C30D77B8C004A0457 /* Exceptions for "AIChatCourse" folder in "AIChatCourse" target */,
+			);
 			path = AIChatCourse;
 			sourceTree = "<group>";
 		};
@@ -51,6 +68,7 @@
 		71B9620B30CEF913004A0457 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
+				71B9633430D77D08004A0457 /* SDWebImageSwiftUI in Frameworks */,
 			);
 		};
 		71B9621830CEF914004A0457 /* Frameworks */ = {
@@ -72,6 +90,7 @@
 				71B9621030CEF913004A0457 /* AIChatCourse */,
 				71B9621E30CEF914004A0457 /* AIChatCourseTests */,
 				71B9622830CEF914004A0457 /* AIChatCourseUITests */,
+				71B9633230D77D08004A0457 /* Frameworks */,
 				71B9620F30CEF913004A0457 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -84,6 +103,13 @@
 				71B9622530CEF914004A0457 /* AIChatCourseUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		71B9633230D77D08004A0457 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -103,6 +129,9 @@
 				71B9621030CEF913004A0457 /* AIChatCourse */,
 			);
 			name = AIChatCourse;
+			packageProductDependencies = (
+				71B9633330D77D08004A0457 /* SDWebImageSwiftUI */,
+			);
 			productName = AIChatCourse;
 			productReference = 71B9620E30CEF913004A0457 /* AIChatCourse.app */;
 			productType = "com.apple.product-type.application";
@@ -181,6 +210,9 @@
 			);
 			mainGroup = 71B9620530CEF913004A0457;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				71B9632D30D77BD0004A0457 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 71B9620F30CEF913004A0457 /* Products */;
 			projectDirPath = "";
@@ -374,10 +406,10 @@
 				DEVELOPMENT_TEAM = C24DMDMK6D;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AIChatCourse/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "AI Chat";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = NO;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -412,10 +444,10 @@
 				DEVELOPMENT_TEAM = C24DMDMK6D;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AIChatCourse/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "AI Chat";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = NO;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -560,6 +592,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		71B9632D30D77BD0004A0457 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SDWebImage/SDWebImageSwiftUI.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.1.4;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		71B9633330D77D08004A0457 /* SDWebImageSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 71B9632D30D77BD0004A0457 /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */;
+			productName = SDWebImageSwiftUI;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 71B9620630CEF913004A0457 /* Project object */;
 	validationLevel = 1;
