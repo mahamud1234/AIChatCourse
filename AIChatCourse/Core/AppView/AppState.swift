@@ -25,7 +25,7 @@ class AppState {
 
 extension UserDefaults {
     private struct Keys {
-        static let showTabBarView2 = "showTabBarView2"
+        static let showTabBarView2 = "showTabBarView3"
     }
     static var showTabBarView2: Bool {
         get {
