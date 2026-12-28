@@ -36,18 +36,7 @@ struct HeroCell: View {
                 }
                 .padding(16)
                 .foregroundStyle(Color.white)
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .background(
-                    LinearGradient(
-                        colors: [
-                            Color.black.opacity(0),
-                            Color.black.opacity(0.3),
-                            Color.black.opacity(0.4)
-                        ],
-                        startPoint: .top,
-                        endPoint: .bottom
-                    )
-                )
+                .addLinearBackgroundToText()
             }
         )
         .cornerRadius(16)

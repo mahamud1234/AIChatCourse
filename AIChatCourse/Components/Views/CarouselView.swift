@@ -11,6 +11,7 @@ struct CarouselView<Content: View, T: Hashable>: View {
     var items: [T]
     @ViewBuilder var content: (T) -> Content
     @State private var selection: T?
+
     var body: some View {
         VStack(spacing: 12) {
             ScrollView(.horizontal) {

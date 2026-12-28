@@ -115,7 +115,7 @@ struct AvatarDescriptionBuilder {
 }
 
 
-enum CharacterOption: String {
+enum CharacterOption: String, CaseIterable, Hashable {
     case man, woman, alien, robot, dog, cat
 
     static var `default`: Self { .man }

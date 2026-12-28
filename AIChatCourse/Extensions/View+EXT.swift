@@ -23,4 +23,26 @@ extension View {
         .padding(8)
         .background(Color.black.opacity(0.0001))
     }
+
+    func clearingListBackground() -> some View {
+        self
+        .listRowInsets(EdgeInsets(top: 0, leading: 0, bottom: 0, trailing: 0))
+        .listRowBackground(Color.clear)
+    }
+
+    func addLinearBackgroundToText() -> some View {
+        self
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(
+                LinearGradient(
+                    colors: [
+                        Color.black.opacity(0),
+                        Color.black.opacity(0.3),
+                        Color.black.opacity(0.4)
+                    ],
+                    startPoint: .top,
+                    endPoint: .bottom
+                )
+            )
+    }
 }
