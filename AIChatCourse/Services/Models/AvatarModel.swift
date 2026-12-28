@@ -110,15 +110,24 @@ struct AvatarDescriptionBuilder {
     }
 
     var characterDescription: String {
-        "a \(chracterOption.rawValue) that is \(characterAction.rawValue) in the |\(characterLocation.rawValue)|"
+        let prefix = chracterOption.startWithVowel ? "An" : "A"
+        return "\(prefix) \(chracterOption.rawValue) that is \(characterAction.rawValue) in the \(characterLocation.rawValue)."
     }
 }
 
 
 enum CharacterOption: String, CaseIterable, Hashable {
-    case man, woman, alien, robot, dog, cat
+    case man, woman, alien, robot, dog, cat, elephant
 
     static var `default`: Self { .man }
+    var startWithVowel: Bool {
+        switch self {
+        case .alien, .elephant:
+            return true
+        default:
+            return false
+        }
+    }
 }
 
 enum CharacterAction: String {
