@@ -56,17 +56,18 @@ struct OnboardingCompletedView: View {
         .disabled(isCompletingProfileSetup)
     }
 
+
     func onFinishButtonPressed() {
         isCompletingProfileSetup = true
 
         Task {
-            try await Task.sleep(for: .seconds(2))
+            try? await Task.sleep(for: .seconds(2))
             isCompletingProfileSetup = false
-        }
-        // other logic to complete onboarding
-        root.updateViewState(showTabBarView: true)
-    }
 
+            // other logic to complete onboarding
+            root.updateViewState(showTabBarView: true)
+        }
+    }
 
 }
 
