@@ -36,11 +36,11 @@ struct ChatMassageModel {
         return seenByIds.contains(userId)
     }
 
-    static var mock: ChatMassageModel {
+    static var mock: Self {
         mocks[0]
     }
 
-    static var mocks: [ChatMassageModel] {
+    static var mocks: [Self] {
         let now = Date()
 
         return [
