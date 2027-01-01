@@ -31,6 +31,11 @@ struct ChatMassageModel {
         self.dateCreated = dateCreated
     }
 
+    func hasBeenSeenBy(userId: String) -> Bool {
+        guard let seenByIds else { return false }
+        return seenByIds.contains(userId)
+    }
+
     static var mock: ChatMassageModel {
         mocks[0]
     }
@@ -44,7 +49,7 @@ struct ChatMassageModel {
                 chatId: "mock_chat_1",
                 authorId: "user_1",
                 content: "Hello, how are you?",
-                seenByIds: ["user_1", "avatar_1"],
+                seenByIds: ["user_1", "user_2"],
                 dateCreated: now.addingTimeInterval(minutes: -10)
             ),
             ChatMassageModel(
@@ -52,7 +57,7 @@ struct ChatMassageModel {
                 chatId: "mock_chat_1",
                 authorId: "avatar_1",
                 content: "I'm doing great! How can I help you today?",
-                seenByIds: ["user_1", "avatar_1"],
+                seenByIds: ["user_1", "user_2, user_3"],
                 dateCreated: now.addingTimeInterval(minutes: -8)
             ),
             ChatMassageModel(
@@ -60,7 +65,7 @@ struct ChatMassageModel {
                 chatId: "mock_chat_1",
                 authorId: "user_1",
                 content: "Can you tell me a fun fact about space?",
-                seenByIds: ["user_1", "avatar_1"],
+                seenByIds: ["user_1"],
                 dateCreated: now.addingTimeInterval(minutes: -5)
             ),
             ChatMassageModel(
